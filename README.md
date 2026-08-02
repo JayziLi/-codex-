@@ -1,4 +1,6 @@
-# 小蕾米 Codex 宠物
+# 蕾米埃尔codex宠物
+
+![蕾米埃尔待机动画](action-review/gif/待机.gif)
 
 ## 一键安装（Windows）
 
