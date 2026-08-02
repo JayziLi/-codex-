@@ -1,0 +1,118 @@
+{
+  "ok": true,
+  "errors": [],
+  "atlas_size": [
+    1536,
+    1872
+  ],
+  "transparent_rgb_residue_count": 0,
+  "motion": {
+    "frame_count": 90,
+    "frame_duration_ms": 110,
+    "total_duration_ms": 9900,
+    "loop": 0,
+    "file_size_bytes": 31596732
+  },
+  "placeholder_states": [],
+  "rows": [
+    {
+      "index": 0,
+      "state": "idle",
+      "source": "待机.gif",
+      "spatial_frame_count": 6,
+      "source_frame_count": 120,
+      "source_duration_ms": 3600,
+      "placeholder": false
+    },
+    {
+      "index": 1,
+      "state": "running-right",
+      "source": "触摸弹跳.gif",
+      "spatial_frame_count": 8,
+      "source_frame_count": 158,
+      "source_duration_ms": 4740,
+      "placeholder": false
+    },
+    {
+      "index": 2,
+      "state": "running-left",
+      "source": "触摸弹跳.gif",
+      "spatial_frame_count": 8,
+      "source_frame_count": 158,
+      "source_duration_ms": 4740,
+      "placeholder": false
+    },
+    {
+      "index": 3,
+      "state": "waving",
+      "source": "开心.gif",
+      "spatial_frame_count": 4,
+      "source_frame_count": 60,
+      "source_duration_ms": 1800,
+      "placeholder": false
+    },
+    {
+      "index": 4,
+      "state": "jumping",
+      "source": "触摸弹跳.gif",
+      "spatial_frame_count": 5,
+      "source_frame_count": 158,
+      "source_duration_ms": 4740,
+      "placeholder": false
+    },
+    {
+      "index": 5,
+      "state": "failed",
+      "source": "写代码（报错）.gif",
+      "spatial_frame_count": 8,
+      "source_frame_count": 32,
+      "source_duration_ms": 960,
+      "placeholder": false
+    },
+    {
+      "index": 6,
+      "state": "waiting",
+      "source": "期待.gif",
+      "spatial_frame_count": 6,
+      "source_frame_count": 160,
+      "source_duration_ms": 4800,
+      "placeholder": false
+    },
+    {
+      "index": 7,
+      "state": "running",
+      "source": "写代码.gif",
+      "spatial_frame_count": 6,
+      "source_frame_count": 64,
+      "source_duration_ms": 1920,
+      "placeholder": false
+    },
+    {
+      "index": 8,
+      "state": "review",
+      "source": "思考.gif",
+      "spatial_frame_count": 6,
+      "source_frame_count": 160,
+      "source_duration_ms": 4800,
+      "placeholder": false
+    }
+  ],
+  "animated_webp": {
+    "ok": true,
+    "format": "WEBP",
+    "animated": true
+  },
+  "qa": {
+    "contact_sheet": "C:\\Users\\Ji's Destop\\Documents\\雷米桌宠\\qa\\contact-sheet.png",
+    "preview_dir": "C:\\Users\\Ji's Destop\\Documents\\雷米桌宠\\qa\\previews",
+    "preview_count": 9
+  },
+  "candidates": [
+    {
+      "frame_duration_ms": 110,
+      "frame_count": 90,
+      "file_size_bytes": 31596732,
+      "within_size_limit": true
+    }
+  ]
+}

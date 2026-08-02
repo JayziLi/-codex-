@@ -1,0 +1,14 @@
+{
+  "states": {
+    "idle": "待机.gif",
+    "running-right": "触摸弹跳.gif",
+    "running-left": "触摸弹跳.gif",
+    "waving": "开心.gif",
+    "jumping": "触摸弹跳.gif",
+    "failed": "写代码（报错）.gif",
+    "waiting": "期待.gif",
+    "running": "写代码.gif",
+    "review": "思考.gif"
+  },
+  "placeholders": []
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "little-remielle-codex-pet"
+version = "0.1.0"
+description = "Build the Little-Remielle artwork into a Codex-compatible pet atlas."
+requires-python = ">=3.11"
+dependencies = ["Pillow>=11,<13"]
+
+[project.scripts]
+remielle-pet = "remielle_pet.desktop.app:main"
+remielle-pet-mcp = "remielle_pet.desktop.mcp_server:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
